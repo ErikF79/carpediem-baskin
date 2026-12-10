@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:45:06+00:00",
+  "generated_at": "2026-12-10T02:01:12+00:00",
   "config": {
     "app_name": "CarpeDiem Baskin",
     "federations": [
@@ -279,81 +279,6 @@
       },
       "has_convocations": true,
       "has_unavailabilities": true,
-      "has_transport": false
-    },
-    {
-      "id": 13,
-      "match_date": "2026-11-22",
-      "match_time": "15:00:00",
-      "competition": "Campionato EISI 2026/2027",
-      "matchday": 2,
-      "home_score": null,
-      "away_score": null,
-      "notes": null,
-      "published": true,
-      "federation": {
-        "id": 1,
-        "code": "EISI",
-        "name": "Ente Italiano Sport Inclusivi",
-        "logo_url": "/static/assets/eisi.png",
-        "color": "#5b6b7d"
-      },
-      "home_team": {
-        "id": 1,
-        "name": "CarpeDiem Baskin",
-        "logo_url": "/static/assets/carpediem.png",
-        "city": "Fiumicello Villa Vicentina",
-        "is_ours": true,
-        "federations": [
-          {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
-            "id": 1,
-            "code": "EISI",
-            "name": "Ente Italiano Sport Inclusivi",
-            "logo_url": "/static/assets/eisi.png",
-            "color": "#5b6b7d"
-          }
-        ]
-      },
-      "away_team": {
-        "id": 21,
-        "name": "Boom Latisana",
-        "logo_url": "https://lh3.googleusercontent.com/pw/AP1GczPtvxmt_b1qhNGrAjq6CzEJYu3UvCVktqJsxnhnrg-fbw0G8GacKPdt5lrszXALmU5BO1-xO48pE9MArmJIVWoqx5tp3_G_n_IlpOxl6Z97eUtORXt6B6ejcDCJlU499nAJuS7T6wZe2_pU2QzfLurk=w280-h135-s-no-gm?authuser=0",
-        "city": null,
-        "is_ours": false,
-        "federations": [
-          {
-            "id": 1,
-            "code": "EISI",
-            "name": "Ente Italiano Sport Inclusivi",
-            "logo_url": "/static/assets/eisi.png",
-            "color": "#5b6b7d"
-          }
-        ]
-      },
-      "venue": {
-        "id": 9,
-        "name": "Pala Marson Turriaco",
-        "address": "piazzale Atleti Azzurri d'Italia, 14 - 34070 - Turriaco (GO)",
-        "maps_url": "https://maps.google.com/?q=Palestra+Palestra Turriaco",
-        "teams": [
-          {
-            "id": 1,
-            "name": "CarpeDiem Baskin",
-            "logo_url": "/static/assets/carpediem.png",
-            "city": "Fiumicello Villa Vicentina",
-            "is_ours": true
-          }
-        ]
-      },
-      "has_convocations": false,
-      "has_unavailabilities": false,
       "has_transport": false
     },
     {
@@ -678,6 +603,81 @@
         "address": null,
         "maps_url": "https://maps.google.com/?q=Palestra+Palestra Latisana",
         "teams": []
+      },
+      "has_convocations": false,
+      "has_unavailabilities": false,
+      "has_transport": false
+    },
+    {
+      "id": 13,
+      "match_date": "2026-12-15",
+      "match_time": "19:00:00",
+      "competition": "Campionato EISI 2026/2027",
+      "matchday": 2,
+      "home_score": null,
+      "away_score": null,
+      "notes": null,
+      "published": true,
+      "federation": {
+        "id": 1,
+        "code": "EISI",
+        "name": "Ente Italiano Sport Inclusivi",
+        "logo_url": "/static/assets/eisi.png",
+        "color": "#5b6b7d"
+      },
+      "home_team": {
+        "id": 1,
+        "name": "CarpeDiem Baskin",
+        "logo_url": "/static/assets/carpediem.png",
+        "city": "Fiumicello Villa Vicentina",
+        "is_ours": true,
+        "federations": [
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
+          },
+          {
+            "id": 1,
+            "code": "EISI",
+            "name": "Ente Italiano Sport Inclusivi",
+            "logo_url": "/static/assets/eisi.png",
+            "color": "#5b6b7d"
+          }
+        ]
+      },
+      "away_team": {
+        "id": 21,
+        "name": "Boom Latisana",
+        "logo_url": "https://lh3.googleusercontent.com/pw/AP1GczPtvxmt_b1qhNGrAjq6CzEJYu3UvCVktqJsxnhnrg-fbw0G8GacKPdt5lrszXALmU5BO1-xO48pE9MArmJIVWoqx5tp3_G_n_IlpOxl6Z97eUtORXt6B6ejcDCJlU499nAJuS7T6wZe2_pU2QzfLurk=w280-h135-s-no-gm?authuser=0",
+        "city": null,
+        "is_ours": false,
+        "federations": [
+          {
+            "id": 1,
+            "code": "EISI",
+            "name": "Ente Italiano Sport Inclusivi",
+            "logo_url": "/static/assets/eisi.png",
+            "color": "#5b6b7d"
+          }
+        ]
+      },
+      "venue": {
+        "id": 9,
+        "name": "Pala Marson Turriaco",
+        "address": "piazzale Atleti Azzurri d'Italia, 14 - 34070 - Turriaco (GO)",
+        "maps_url": "https://maps.google.com/?q=Palestra+Palestra Turriaco",
+        "teams": [
+          {
+            "id": 1,
+            "name": "CarpeDiem Baskin",
+            "logo_url": "/static/assets/carpediem.png",
+            "city": "Fiumicello Villa Vicentina",
+            "is_ours": true
+          }
+        ]
       },
       "has_convocations": false,
       "has_unavailabilities": false,
