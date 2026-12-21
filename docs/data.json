@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:59:49+00:00",
+  "generated_at": "2026-12-21T03:18:09+00:00",
   "config": {
     "app_name": "CarpeDiem Baskin",
     "federations": [
@@ -84,18 +84,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -180,18 +180,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -255,18 +255,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -322,18 +322,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -402,18 +402,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -425,18 +425,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -484,18 +484,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -507,18 +507,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -566,18 +566,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -633,18 +633,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -708,18 +708,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -799,18 +799,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -850,18 +850,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -941,18 +941,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -992,18 +992,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -1083,18 +1083,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -1158,18 +1158,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -1225,18 +1225,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -1300,18 +1300,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -1359,18 +1359,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -1434,18 +1434,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -1525,18 +1525,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
@@ -1576,18 +1576,18 @@
         "is_ours": true,
         "federations": [
           {
-            "id": 2,
-            "code": "CSAIN",
-            "name": "Baskin CSAIN",
-            "logo_url": "/static/assets/csain.png",
-            "color": "#8e1b32"
-          },
-          {
             "id": 1,
             "code": "EISI",
             "name": "Ente Italiano Sport Inclusivi",
             "logo_url": "/static/assets/eisi.png",
             "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
           }
         ]
       },
