@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:53:18+00:00",
+  "generated_at": "2026-12-30T01:02:56+00:00",
   "config": {
     "app_name": "CarpeDiem Baskin",
     "federations": [
@@ -755,7 +755,7 @@
         ]
       },
       "has_convocations": false,
-      "has_unavailabilities": false,
+      "has_unavailabilities": true,
       "has_transport": false
     },
     {
@@ -5953,6 +5953,159 @@
       "unavailabilities": [],
       "transport": []
     },
+    "15": {
+      "id": 15,
+      "match_date": "2027-01-09",
+      "match_time": "15:00:00",
+      "competition": "Campionato EISI 2026/2027",
+      "matchday": 4,
+      "home_score": null,
+      "away_score": null,
+      "notes": null,
+      "published": true,
+      "federation": {
+        "id": 1,
+        "code": "EISI",
+        "name": "Ente Italiano Sport Inclusivi",
+        "logo_url": "/static/assets/eisi.png",
+        "color": "#5b6b7d"
+      },
+      "home_team": {
+        "id": 1,
+        "name": "CarpeDiem Baskin",
+        "logo_url": "/static/assets/carpediem.png",
+        "city": "Fiumicello Villa Vicentina",
+        "is_ours": true,
+        "federations": [
+          {
+            "id": 1,
+            "code": "EISI",
+            "name": "Ente Italiano Sport Inclusivi",
+            "logo_url": "/static/assets/eisi.png",
+            "color": "#5b6b7d"
+          },
+          {
+            "id": 2,
+            "code": "CSAIN",
+            "name": "Baskin CSAIN",
+            "logo_url": "/static/assets/csain.png",
+            "color": "#8e1b32"
+          }
+        ]
+      },
+      "away_team": {
+        "id": 19,
+        "name": "Trieste All IN",
+        "logo_url": "https://lh3.googleusercontent.com/pw/AP1GczO_DtsNkpA5q2gQuXnEUFSyJ5D2WgfClPttF4fPJIKPB0bHBjZjc83jYieA8tldsOeucFI_IQpplggi2iggOyL-I8laQpBloXB4yUb4gy5MCEULM7vJ6uyJEHqk6pouSy31TocqsregAuoQxTc2BXX0=w911-h869-s-no-gm?authuser=0",
+        "city": null,
+        "is_ours": false,
+        "federations": [
+          {
+            "id": 1,
+            "code": "EISI",
+            "name": "Ente Italiano Sport Inclusivi",
+            "logo_url": "/static/assets/eisi.png",
+            "color": "#5b6b7d"
+          }
+        ]
+      },
+      "venue": {
+        "id": 2,
+        "name": "Pala Brumatti",
+        "address": "Piazzale Divisione Mantova, 2, 34170 Gorizia GO",
+        "maps_url": "https://maps.google.com/?q=Gorizia",
+        "teams": [
+          {
+            "id": 18,
+            "name": "Tigers Goriziana",
+            "logo_url": "https://lh3.googleusercontent.com/pw/AP1GczO5Dn5rZOSF9W_83Cht4XcWWxVyttYbnSQJMNtBsp7S_DdQp_6Wjpkz9q-Gsh1rgL85mGL2n6N716MZYh5GNKtVP9qQ8A8wefANtpQoQYEw5FIbc4BXllYEAk20msp-R8_88dxlVaC-1tVc8pdhQ3_7=w219-h230-s-no-gm?authuser=0",
+            "city": null,
+            "is_ours": false
+          }
+        ]
+      },
+      "has_convocations": false,
+      "has_unavailabilities": true,
+      "has_transport": false,
+      "convocations": [],
+      "unavailabilities": [
+        {
+          "id": 14,
+          "player_id": 10,
+          "date": "2027-01-09",
+          "reason": null,
+          "player": {
+            "id": 10,
+            "first_name": "Alice",
+            "last_name": "Agazzi",
+            "photo_url": "https://lh3.googleusercontent.com/pw/AP1GczOs_qX-L16BHe3aa9HTmz-nNLmCzaafSAlZxawSAqMFYjkOvCAFpJfgmXypWtPdC_MsSsLO8z6tGSn7ub8mwMMQ8PLojKP1FtTyxItbKRs1F9dHwNbI-_R8Ns0E7QODM7P5rK1_Sdcm3TrBLbW6CTuq=w151-h192-s-no-gm?authuser=0",
+            "code_eisi": "26004466",
+            "code_csain": "3180628",
+            "role": 2,
+            "role2_type": "2T",
+            "jersey_number": 20,
+            "shot_distance_cm": null,
+            "active": true,
+            "email": null,
+            "phone": null,
+            "federations": [
+              {
+                "id": 1,
+                "code": "EISI",
+                "name": "Ente Italiano Sport Inclusivi",
+                "logo_url": "/static/assets/eisi.png",
+                "color": "#5b6b7d"
+              },
+              {
+                "id": 2,
+                "code": "CSAIN",
+                "name": "Baskin CSAIN",
+                "logo_url": "/static/assets/csain.png",
+                "color": "#8e1b32"
+              }
+            ]
+          }
+        },
+        {
+          "id": 15,
+          "player_id": 28,
+          "date": "2027-01-09",
+          "reason": null,
+          "player": {
+            "id": 28,
+            "first_name": "Oberdan",
+            "last_name": "Agazzi",
+            "photo_url": "https://lh3.googleusercontent.com/pw/AP1GczPLPx51p6MgSIhrM_MkhSpGun4lr533pcfOirWwm2SSXi6bPn0uEpV5Gly6A8YGklyjomeLnpy3biutszLg15C7dwpp2-TGE6194pmKX8bKJt4vp72xtMLdDHl8mr3HBzwbhrwgFxdD0_D5h43nvNxY=w227-h228-s-no-gm?authuser=0",
+            "code_eisi": "26004465",
+            "code_csain": "3180623",
+            "role": 4,
+            "role2_type": null,
+            "jersey_number": 42,
+            "shot_distance_cm": null,
+            "active": true,
+            "email": null,
+            "phone": null,
+            "federations": [
+              {
+                "id": 1,
+                "code": "EISI",
+                "name": "Ente Italiano Sport Inclusivi",
+                "logo_url": "/static/assets/eisi.png",
+                "color": "#5b6b7d"
+              },
+              {
+                "id": 2,
+                "code": "CSAIN",
+                "name": "Baskin CSAIN",
+                "logo_url": "/static/assets/csain.png",
+                "color": "#8e1b32"
+              }
+            ]
+          }
+        }
+      ],
+      "transport": []
+    },
     "4": {
       "id": 4,
       "match_date": "2027-01-10",
@@ -6037,6 +6190,154 @@
             "role2_type": null,
             "jersey_number": 10,
             "shot_distance_cm": 128,
+            "active": true,
+            "email": null,
+            "phone": null,
+            "federations": [
+              {
+                "id": 1,
+                "code": "EISI",
+                "name": "Ente Italiano Sport Inclusivi",
+                "logo_url": "/static/assets/eisi.png",
+                "color": "#5b6b7d"
+              },
+              {
+                "id": 2,
+                "code": "CSAIN",
+                "name": "Baskin CSAIN",
+                "logo_url": "/static/assets/csain.png",
+                "color": "#8e1b32"
+              }
+            ]
+          }
+        },
+        {
+          "id": 16,
+          "player_id": 6,
+          "date": "2027-01-10",
+          "reason": null,
+          "player": {
+            "id": 6,
+            "first_name": "Alessandro",
+            "last_name": "Gallas",
+            "photo_url": "https://lh3.googleusercontent.com/pw/AP1GczPLcfdFEBJIGNAZcsYTM1YKeiPI5hAfXepZ4F6fAjE0EJJKd1lSR-ZHnmyQxlgvwfukq6uj_qD7BM55elDBRKxWEwsorVSWmH34eUbhjr0VtmJS2S8yIlgiM-VQgJbusUAI3aMnhziY92M-oFfSk4Ex=w150-h207-s-no-gm?authuser=0",
+            "code_eisi": "26005811",
+            "code_csain": "3180632",
+            "role": 2,
+            "role2_type": "2T",
+            "jersey_number": null,
+            "shot_distance_cm": null,
+            "active": true,
+            "email": null,
+            "phone": null,
+            "federations": [
+              {
+                "id": 1,
+                "code": "EISI",
+                "name": "Ente Italiano Sport Inclusivi",
+                "logo_url": "/static/assets/eisi.png",
+                "color": "#5b6b7d"
+              },
+              {
+                "id": 2,
+                "code": "CSAIN",
+                "name": "Baskin CSAIN",
+                "logo_url": "/static/assets/csain.png",
+                "color": "#8e1b32"
+              }
+            ]
+          }
+        },
+        {
+          "id": 17,
+          "player_id": 4,
+          "date": "2027-01-10",
+          "reason": null,
+          "player": {
+            "id": 4,
+            "first_name": "Giulia",
+            "last_name": "Bedin",
+            "photo_url": "https://lh3.googleusercontent.com/pw/AP1GczNYEagjJRXKwf6A1mW45NQGh059ESLzf83CVlPE39uSI9zwntkQ8OPg-AJhYG7FHm9ympXTUeZkwpmFya3F-wf9OfYsvYy06gdo8X3YLdNmc19qoQKD30CnQDHsHGssz8cUUWn6B9tVkF3KNiKhS9HE=w205-h260-s-no-gm?authuser=0",
+            "code_eisi": "26003895",
+            "code_csain": "3180631",
+            "role": 1,
+            "role2_type": null,
+            "jersey_number": 11,
+            "shot_distance_cm": 125,
+            "active": true,
+            "email": "licia.fumis@gmail.com",
+            "phone": null,
+            "federations": [
+              {
+                "id": 1,
+                "code": "EISI",
+                "name": "Ente Italiano Sport Inclusivi",
+                "logo_url": "/static/assets/eisi.png",
+                "color": "#5b6b7d"
+              },
+              {
+                "id": 2,
+                "code": "CSAIN",
+                "name": "Baskin CSAIN",
+                "logo_url": "/static/assets/csain.png",
+                "color": "#8e1b32"
+              }
+            ]
+          }
+        },
+        {
+          "id": 18,
+          "player_id": 9,
+          "date": "2027-01-10",
+          "reason": null,
+          "player": {
+            "id": 9,
+            "first_name": "Giuseppe",
+            "last_name": "Virgulin",
+            "photo_url": "https://lh3.googleusercontent.com/pw/AP1GczOvP1-bHia03ttHWYg5-jSDSbO5V1Dnnc6dyjQUd7KN1DneUeQ9eCbrrFgrDRuEdQvBp6TrY3_LVJVpcC0ETe4gLtkSlBX04Bdk8GbChBCVgL-hk5wDPr2Fb_Dm3iHLiUyxIXm3EXnOIe1QnCQe1bv4=w140-h202-s-no-gm?authuser=0",
+            "code_eisi": "26005812",
+            "code_csain": "3180633",
+            "role": 2,
+            "role2_type": "2T",
+            "jersey_number": 21,
+            "shot_distance_cm": null,
+            "active": true,
+            "email": null,
+            "phone": null,
+            "federations": [
+              {
+                "id": 1,
+                "code": "EISI",
+                "name": "Ente Italiano Sport Inclusivi",
+                "logo_url": "/static/assets/eisi.png",
+                "color": "#5b6b7d"
+              },
+              {
+                "id": 2,
+                "code": "CSAIN",
+                "name": "Baskin CSAIN",
+                "logo_url": "/static/assets/csain.png",
+                "color": "#8e1b32"
+              }
+            ]
+          }
+        },
+        {
+          "id": 19,
+          "player_id": 18,
+          "date": "2027-01-10",
+          "reason": null,
+          "player": {
+            "id": 18,
+            "first_name": "Christian",
+            "last_name": "Spotswood",
+            "photo_url": "https://lh3.googleusercontent.com/pw/AP1GczNuwVjpFh7b9ysOq3_woc1cAJzkD_sjZiyUcIX3Jqx54Qh0gVEwtKlE85XiEJA9ouCiZvMBze5fAaP8c-grjeej5puYVfvTzOR68UYxDhmkcOdkabEVpOgjbyA39LHiN5B1jFR_v5dQGZ-tiStiYFJz=w248-h347-s-no-gm?authuser=0",
+            "code_eisi": "26003897",
+            "code_csain": "1383320",
+            "role": 3,
+            "role2_type": null,
+            "jersey_number": 30,
+            "shot_distance_cm": null,
             "active": true,
             "email": null,
             "phone": null,
